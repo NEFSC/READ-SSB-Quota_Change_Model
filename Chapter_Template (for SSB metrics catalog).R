@@ -33,9 +33,9 @@ https://github.com/Ardini-NOAA/READ-SSB-Quota_Change_Model.git
 
 | **Metric** | **Description** |
   | :--- | :--- |
-  | *Revenue ** | Predicted sector groundfish fishery revenue presented as both groundfish FMP revenue and total revenue (groundfish FMP + non-groundfish FMP) from sector trips. |
-  | *Operating Profit ** | Predicted total revenue minus predicted operating costs. |
-  | *Number of Days at Sea ** | Predicted fishing effort for sector groundfish fishery. |
+  | **Revenue** | Predicted sector groundfish fishery revenue presented as both groundfish FMP revenue and total revenue (groundfish FMP + non-groundfish FMP) from sector trips. |
+  | **Operating Profit** | Predicted total revenue minus predicted operating costs. |
+  | **Number of Days at Sea** | Predicted fishing effort for sector groundfish fishery. |
 
 
 ## Additional Methods/Decision Rules
