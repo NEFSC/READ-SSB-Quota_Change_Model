@@ -21,7 +21,7 @@ The outputs are typically presented as median values from a large number (>=250)
 Chad Demarest, Greg Ardini
 
 ### Data Outputs/Outlets
-https://github.com/Ardini-NOAA/READ-SSB-Quota_Change_Model.git
+https://github.com/NEFSC/READ-SSB-Quota_Change_Model.git
 
 ## List of Metrics
 
